@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uchia Atelier — Dari Ruang Cipta Menjadi Aset Nyata</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #f3f4f6;
+      --muted: #a1a7b3;
+      --accent: #d4af37;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 48px 20px; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin-bottom: 12px; }
+    .tagline { font-size: 1.2rem; color: var(--accent); font-weight: 600; margin-bottom: 18px; }
+    .lead { color: var(--muted); max-width: 68ch; margin-bottom: 28px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 44px; }
+    .btn {
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--card);
+    }
+    .btn.primary { background: var(--accent); color: #111; border-color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 44px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .card h2 { font-size: 1.15rem; margin-bottom: 6px; }
+    .card .role { font-size: 0.85rem; color: var(--accent); margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .footer-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .footer-box strong { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Edisi Komunitas • Mode Rp 0</span>
+    <h1>Uchia Atelier</h1>
+    <p class="tagline">“Dari Ruang Cipta Menjadi Aset Nyata.”</p>
+    <p class="lead">
+      Portal resmi bagi pengunjung setia untuk mengikuti kurasi sistem, narasi, dan karya fisik di bawah arahan
+      <strong>owner zack_uchia</strong> dan Direktur Utama <strong>Tuan Morgan</strong>.
+    </p>
+
+    <div class="actions">
+      <!-- Ganti href di bawah dengan URL asli FB Pro dan YouTube baru Anda -->
+      <a class="btn primary" href="https://www.facebook.com/" target="_blank" rel="noopener">Tonton di FB Pro</a>
+      <a class="btn" href="https://www.youtube.com/" target="_blank" rel="noopener">Buka YouTube Baru</a>
+      <a class="btn" href="mailto:halo.uchiaatelier@gmail.com">Kontak &amp; Kerja Sama</a>
+    </div>
+
+    <section class="grid" aria-label="Divisi Uchia Atelier">
+      <article class="card">
+        <div class="role">Digital &amp; Systems</div>
+        <h2>Uchia Nexus</h2>
+        <p>Infrastruktur digital, sistem terpadu, otomasi, dan konsultasi teknis untuk mengubah alur kerja menjadi aset.</p>
+      </article>
+      <article class="card">
+        <div class="role">Media &amp; Narasi</div>
+        <h2>Uchia Chronicle</h2>
+        <p>Bedah kasus, esai, riset, dan arsip cerita yang menjadi mesin otoritas di FB Pro serta YouTube.</p>
+      </article>
+      <article class="card">
+        <div class="role">Fisik &amp; Kurasi</div>
+        <h2>Uchia Piece</h2>
+        <p>Kurasi objek fisik dan edisi tervalidasi pasar—tanpa menumpuk stok di fase awal.</p>
+      </article>
+    </section>
+
+    <div class="footer-box">
+      <div>
+        <strong>Uchia Atelier</strong> • Domain target: <code>uchiaatelier.com</code> (menyusul)<br />
+        Email sementara: <code>halo.uchiaatelier@gmail.com</code>
+      </div>
+      <div>
+        Dipimpin oleh <strong>owner zack_uchia</strong> &amp; <strong>Tuan Morgan</strong>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
